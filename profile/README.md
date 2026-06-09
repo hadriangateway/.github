@@ -1,3 +1,3 @@
 # Hadrian Gateway
 
-Open-source infrastructure Enterprise AI.
+Open-source infrastructure for enterprise AI.
